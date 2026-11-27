@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Óleo vegetal no atacado | Gran Oils Atacado — amostra</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/estilo.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<!-- MODELO DE PÁGINA DE UM ÓLEO
+     Uma página só para todos os óleos: produto.html?id=<id do dados.js>.
+     No site atual, as páginas /portfolio-item/... existem mas estão vazias.
+     Ao virar tema: single do tipo de conteúdo "Óleo" (uma URL por óleo). -->
+<body data-pagina="produtos">
+<div class="faixa-amostra">Amostra de layout – não é o site oficial da Gran Oils</div>
+<div data-componente="cabecalho"></div>
+
+<main id="pagina-produto">
+<section class="secao-curta fundo-creme"><div class="wrap">
+  <nav class="trilha" aria-label="Você está em" style="color:var(--verde);margin-bottom:26px"><a href="index.html">Home</a> › <a href="produtos.html">Óleos Vegetais</a> › <span>Óleo de <span data-p-nome>Abacate</span></span></nav>
+  <div class="produto-topo">
+    <div class="foto-prod revela"><img id="p-foto" src="img/oleos/abacate.jpg" alt="Óleo de Abacate" width="640" height="480"></div>
+    <div class="revela d1">
+      <span class="tag">Óleo vegetal · atacado</span>
+      <h1>Óleo de <span data-p-nome>Abacate</span></h1>
+      <p class="en" data-p-en>Avocado Oil</p>
+      <div class="mini-selos">
+        <span><img src="img/icones/filtro.png" alt="">100% natural</span>
+        <span><img src="img/icones/rabbit.png" alt="">Cruelty Free</span>
+        <span><img src="img/icones/dna.png" alt="">GMO Free</span>
+      </div>
+      <p class="sub">Óleo vegetal 100% natural, extraído por prensagem a frio, com qualidade atestada por laudos técnicos. Disponível em bombonas e tambores para atender a todas as necessidades da sua empresa.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap" class="mt-2">
+        <a class="btn btn-wa" data-p-wa target="_blank" rel="noopener" href="#">Solicitar orçamento no WhatsApp</a>
+        <a class="btn btn-linha-escura" href="#form-orc">Formulário</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="secao-curta"><div class="wrap grade-2">
+  <div class="revela">
+    <span class="tag">Envases disponíveis</span>
+    <h2>Escolha o volume</h2>
+    <p class="sub">Envase e armazenamento padronizados em salas higienizadas e de acordo com os padrões Anvisa. Análises físico-químicas constantes em laboratórios afiliados.</p>
+  </div>
+  <div class="emb-lista">
+    <div class="emb-item revela"><img src="img/galao-5l.png" alt="Bombona de 5 litros" loading="lazy" width="200" height="200"><strong>5 Litros</strong><span>bombona</span></div>
+    <div class="emb-item revela d1"><img src="img/galao-25l.png" alt="Bombona de 25 litros" loading="lazy" width="200" height="200"><strong>25 Litros</strong><span>bombona</span></div>
+    <div class="emb-item revela d2"><img src="img/tambor-200l.png" alt="Tambor de 200 litros" loading="lazy" width="200" height="200"><strong>200 Litros</strong><span>tambor</span></div>
+  </div>
+</div></section>
+
+<section class="fundo-verde orc"><div class="wrap grade-2">
+  <div class="revela">
+    <span class="tag tag-clara">Orçamento</span>
+    <h2>Óleo de <span data-p-nome>Abacate</span> para a sua empresa</h2>
+    <p class="sub">Informe o volume aproximado e a aplicação. Nossa equipe comercial retorna com disponibilidade e condições.</p>
+  </div>
+  <form class="form revela d1" id="form-orc" data-wa-form="Olá! Gostaria de um orçamento no atacado.">
+    <h3>Solicitar orçamento</h3>
+    <label>Nome<input name="nome" required autocomplete="name"></label>
+    <label>Empresa<input name="empresa" required autocomplete="organization"></label>
+    <label>Óleo<input name="oleos" value="Óleo de Abacate"></label>
+    <label>Envase<select name="envase"><option>Bombona 5 L</option><option>Bombona 25 L</option><option>Tambor 200 L</option><option>Ainda não sei</option></select></label>
+    <label>Quantidade<input name="qtd" placeholder="Ex.: 4 bombonas"></label>
+    <label>Telefone / WhatsApp<input name="tel" type="tel" required autocomplete="tel"></label>
+    <button class="btn btn-ouro" type="submit">Enviar pedido de orçamento</button>
+    <small>Amostra: o botão abre o WhatsApp com os dados preenchidos.</small>
+  </form>
+</div></section>
+
+<section><div class="wrap">
+  <div class="cabeca revela"><span class="tag">Veja também</span><h2>Outros óleos vegetais</h2></div>
+  <div class="produtos" id="relacionados"></div>
+  <div class="centro mt-3"><a class="btn btn-verde" href="produtos.html">Ver todos os óleos →</a></div>
+</div></section>
+</main>
+
+<div data-componente="rodape"></div>
+<script src="assets/js/dados.js"></script>
+<script src="assets/js/componentes.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
