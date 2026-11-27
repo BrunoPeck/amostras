@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gran Oils Atacado — amostra</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --verde:#274135; --verde-2:#1d3128; --ouro:#a2994b; --ouro-claro:#d7dc37;
+  --creme:#f6f3e7; --areia:#ebe6d2; --texto:#2b2b2b; --cinza:#626262; --branco:#fff;
+  --wa:#1fa855; --raio:14px; --sombra:0 10px 30px rgba(20,35,28,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Bai Jamjuree",system-ui,sans-serif;color:var(--texto);background:var(--branco);line-height:1.55;font-size:16px}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:999px;padding:15px 28px;font-size:16px;transition:transform .15s,box-shadow .15s;cursor:pointer;border:0;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+.btn-ouro{background:var(--ouro);color:#fff;box-shadow:0 8px 22px rgba(162,153,75,.35)}
+.btn-ouro:hover{background:#8f8740}
+.btn-linha{border:2px solid rgba(255,255,255,.7);color:#fff}
+.btn-wa{background:var(--wa);color:#fff}
+.tag{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ouro)}
+h1,h2,h3{line-height:1.15;color:var(--verde)}
+h2{font-size:clamp(28px,3.4vw,40px);margin:8px 0 14px}
+.sub{color:var(--cinza);max-width:680px}
+
+/* faixa topo */
+.topo{background:var(--areia);font-size:14px;color:var(--verde)}
+.topo .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.topo b{font-weight:700}
+
+/* cabeçalho */
+header{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 1px 0 #eee}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:78px}
+.logo img{height:50px;width:auto}
+.menu{display:flex;gap:22px;font-size:15px;font-weight:500}
+.menu a:hover{color:var(--ouro)}
+.nav .btn{padding:11px 20px;font-size:15px}
+.menu-mob{display:none}
+
+/* hero */
+.hero{position:relative;color:#fff;background:linear-gradient(90deg,rgba(20,35,28,.94) 0%,rgba(29,49,40,.82) 48%,rgba(29,49,40,.25) 100%),url(img/hero-fabrica.jpg) center/cover}
+.hero .wrap{padding-top:96px;padding-bottom:110px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.hero h1{color:#fff;font-size:clamp(34px,4.6vw,56px);margin:14px 0 18px}
+.hero h1 span{color:var(--ouro-claro)}
+.hero p{font-size:19px;max-width:560px;opacity:.92}
+.hero .acoes{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.selos{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.selos span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);padding:7px 14px;border-radius:999px;font-size:14px}
+.cartao-hero{background:rgba(255,255,255,.96);color:var(--texto);border-radius:var(--raio);padding:28px;box-shadow:var(--sombra)}
+.cartao-hero h3{font-size:21px;margin-bottom:6px}
+.cartao-hero small{color:var(--cinza)}
+
+/* números */
+.numeros{background:var(--verde);color:#fff}
+.numeros .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding-top:34px;padding-bottom:34px}
+.numeros div{border-left:2px solid var(--ouro);padding-left:16px}
+.numeros strong{display:block;font-size:30px;color:var(--ouro-claro);line-height:1.1}
+.numeros span{font-size:15px;opacity:.9}
+
+section{padding:90px 0}
+.cabeca{text-align:center;margin:0 auto 46px}
+.cabeca .sub{margin:0 auto}
+
+/* segmentos */
+.segmentos{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.seg{border-radius:var(--raio);overflow:hidden;background:#fff;box-shadow:var(--sombra);display:flex;flex-direction:column}
+.seg img{height:170px;object-fit:cover;width:100%}
+.seg div{padding:22px;flex:1;display:flex;flex-direction:column}
+.seg h3{font-size:19px;margin-bottom:6px}
+.seg p{font-size:15px;color:var(--cinza);flex:1}
+.seg a{margin-top:14px;font-weight:700;color:var(--ouro)}
+
+/* benefícios */
+.fundo-creme{background:var(--creme)}
+.beneficios{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.ben{background:#fff;border-radius:var(--raio);padding:28px 24px;border-top:4px solid var(--ouro)}
+.ben .ic{width:48px;height:48px;border-radius:12px;background:var(--verde);display:grid;place-items:center;margin-bottom:16px}
+.ben .ic svg{width:26px;height:26px;stroke:var(--ouro-claro);fill:none;stroke-width:2}
+.ben h3{font-size:19px;margin-bottom:6px}
+.ben p{color:var(--cinza);font-size:15px}
+
+/* produtos */
+.produtos{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.prod{border:1px solid #ece8da;border-radius:var(--raio);overflow:hidden;background:#fff;display:flex;flex-direction:column;transition:box-shadow .2s}
+.prod:hover{box-shadow:var(--sombra)}
+.prod img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.prod div{padding:16px 18px 20px;display:flex;flex-direction:column;flex:1}
+.prod h3{font-size:18px}
+.prod small{color:var(--cinza);margin-bottom:14px}
+.prod .btn{margin-top:auto;justify-content:center;padding:11px 16px;font-size:15px}
+.ver-todos{text-align:center;margin-top:36px}
+.ver-todos a{font-weight:700;color:var(--verde);border-bottom:2px solid var(--ouro)}
+
+/* embalagens */
+.emb{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.emb-lista{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.emb-item{background:#fff;border-radius:var(--raio);text-align:center;padding:22px 10px;box-shadow:var(--sombra)}
+.emb-item img{height:110px;width:auto;margin:0 auto 10px;object-fit:contain}
+.emb-item strong{font-size:22px;color:var(--verde)}
+
+/* qualidade */
+.qual{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:center}
+.qual img{border-radius:var(--raio);box-shadow:var(--sombra);height:100%;object-fit:cover}
+.lista-check{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:16px 24px;margin-top:22px}
+.lista-check li{padding-left:30px;position:relative}
+.lista-check li:before{content:"";position:absolute;left:0;top:4px;width:18px;height:18px;border-radius:50%;background:var(--ouro) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/12px no-repeat}
+.lista-check strong{display:block;color:var(--verde)}
+.lista-check span{font-size:14px;color:var(--cinza)}
+
+/* orçamento */
+.orc{background:linear-gradient(120deg,var(--verde-2),var(--verde));color:#fff}
+.orc .wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.orc h2{color:#fff}
+.orc p{opacity:.9}
+.orc ul{list-style:none;margin-top:20px}
+.orc li{margin:10px 0;padding-left:26px;position:relative}
+.orc li:before{content:"✓";position:absolute;left:0;color:var(--ouro-claro);font-weight:700}
+form{background:#fff;color:var(--texto);border-radius:var(--raio);padding:28px;box-shadow:var(--sombra);display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form h3{grid-column:1/-1;font-size:22px}
+form label{font-size:14px;font-weight:600;display:flex;flex-direction:column;gap:6px}
+form .full{grid-column:1/-1}
+input,select,textarea{font:inherit;padding:12px 14px;border:1px solid #d9d5c6;border-radius:10px;background:#fbfaf5}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--ouro);border-color:transparent}
+form .btn{grid-column:1/-1;justify-content:center}
+form small{grid-column:1/-1;color:var(--cinza);font-size:13px;text-align:center}
+
+/* rodapé */
+footer{background:#14231c;color:#cfd6cf;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px;padding-top:60px;padding-bottom:40px}
+footer h4{color:#fff;margin-bottom:14px;font-size:16px}
+footer a:hover{color:var(--ouro-claro)}
+footer li{list-style:none;margin:6px 0}
+footer .logo-rod{background:#fff;display:inline-block;padding:10px 14px;border-radius:10px;margin-bottom:16px}
+footer .logo-rod img{height:42px}
+.copy{border-top:1px solid rgba(255,255,255,.1);text-align:center;padding:18px 20px;font-size:13px;opacity:.7}
+
+.wa-flut{position:fixed;right:20px;bottom:20px;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 8px 20px rgba(0,0,0,.25);z-index:30}
+.wa-flut svg{width:32px;height:32px;fill:#fff}
+.amostra{position:fixed;left:16px;bottom:16px;background:#000;color:#fff;font-size:12px;padding:6px 10px;border-radius:6px;opacity:.75;z-index:30}
+
+@media (max-width:1000px){
+  .menu{display:none}
+  .hero .wrap,.emb,.qual,.orc .wrap{grid-template-columns:1fr}
+  .segmentos,.beneficios,.produtos{grid-template-columns:repeat(2,1fr)}
+  .numeros .wrap{grid-template-columns:repeat(2,1fr)}
+  footer .wrap{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  body{font-size:15px}
+  section{padding:60px 0}
+  .wrap{padding:0 16px}
+  .nav{height:66px}
+  .logo img{height:40px}
+  .nav .btn span{display:none}
+  .nav .btn{padding:10px 16px}
+  .hero{background:linear-gradient(180deg,rgba(20,35,28,.92),rgba(29,49,40,.85)),url(img/hero-fabrica.jpg) center/cover}
+  .hero .wrap{padding-top:54px;padding-bottom:60px}
+  .hero p{font-size:17px}
+  .hero .btn{width:100%;justify-content:center}
+  .cartao-hero{display:none}
+  .segmentos,.beneficios{grid-template-columns:1fr}
+  .produtos{grid-template-columns:1fr 1fr;gap:12px}
+  .prod div{padding:12px}
+  .prod h3{font-size:16px}
+  .lista-check{grid-template-columns:1fr}
+  form{grid-template-columns:1fr;padding:22px}
+  .emb-lista{gap:10px}
+  .emb-item img{height:80px}
+  .topo .wrap{justify-content:center;text-align:center}
+  .topo .so-desk{display:none}
+}
+</style>
+</head>
+<body>
+
+<div class="topo"><div class="wrap">
+  <span>Atendimento <b>segunda a sexta, 9h às 18h</b> · WhatsApp <b>+55 11 9 3467-4007</b></span>
+  <span class="so-desk">Procurando para uso pessoal? <a href="https://www.granoils.com.br/" style="text-decoration:underline">Loja varejo</a></span>
+</div></div>
+
+<header><div class="wrap nav">
+  <a class="logo" href="#"><img src="img/logo-granoils.png" alt="Gran Oils — Natureza que transforma"></a>
+  <nav class="menu">
+    <a href="#segmentos">Linhas</a>
+    <a href="#produtos">Óleos Vegetais</a>
+    <a href="#embalagens">Embalagens</a>
+    <a href="#qualidade">Sobre nós</a>
+    <a href="#orcamento">Contato</a>
+  </nav>
+  <a class="btn btn-ouro" href="#orcamento">Solicitar orçamento<span></span></a>
+</div></header>
+
+<section class="hero" style="padding:0"><div class="wrap">
+  <div>
+    <span class="tag" style="color:var(--ouro-claro)">Atacado Gran Oils · para empresas e indústria</span>
+    <h1>Óleos 100% naturais prensados a frio, <span>no volume que sua empresa precisa.</span></h1>
+    <p>Mais de 40 variedades de óleos vegetais, com laudos técnicos comprovando a qualidade, para cosméticos, alimentício, ração e saúde animal.</p>
+    <div class="acoes">
+      <a class="btn btn-ouro" href="#orcamento">Solicitar orçamento</a>
+      <a class="btn btn-linha" href="#produtos">Ver portfólio</a>
+    </div>
+    <div class="selos"><span>Ingredientes 100% naturais</span><span>Cruelty Free</span><span>GMO Free</span><span>Laudos técnicos</span></div>
+  </div>
+  <div class="cartao-hero">
+    <h3>Seja você um microempreendedor ou uma grande indústria</h3>
+    <small>teremos prazer em atendê-lo!</small>
+    <ul class="lista-check" style="grid-template-columns:1fr;margin-top:18px">
+      <li><strong>Bombonas e tambores</strong><span>5, 25 e 200 litros</span></li>
+      <li><strong>Equipe técnica e comercial</strong><span>orientação nas melhores escolhas</span></li>
+      <li><strong>Manutenção de estoque</strong><span>para garantir o fornecimento contínuo</span></li>
+    </ul>
+    <a class="btn btn-wa" style="width:100%;justify-content:center;margin-top:20px" href="https://api.whatsapp.com/send?phone=5511934674007&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20no%20atacado." target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </div>
+</div></section>
+
+<div class="numeros"><div class="wrap">
+  <div><strong>+40</strong><span>variedades de óleos vegetais naturais</span></div>
+  <div><strong>8 anos</strong><span>consolidados no mercado</span></div>
+  <div><strong>5 · 25 · 200 L</strong><span>bombonas e tambores</span></div>
+  <div><strong>Chile e Peru</strong><span>distribuição exclusiva de óleos marinhos</span></div>
+</div></div>
+
+<section id="segmentos"><div class="wrap">
+  <div class="cabeca"><span class="tag">Nossas linhas</span><h2>Soluções personalizadas para cada cliente</h2>
+  <p class="sub">Distribuição para diversos segmentos da indústria, sempre primando pela qualidade, pontualidade e atendimento diferenciado.</p></div>
+  <div class="segmentos">
+    <div class="seg"><img src="img/amendoas.jpg" alt="Óleos vegetais"><div><h3>Óleos Vegetais</h3><p>100% naturais, prensados a frio, de uso alimentício e cosmético.</p><a href="#produtos">Ver óleos →</a></div></div>
+    <div class="seg"><img src="img/algas.jpg" alt="Óleos de peixe"><div><h3>Óleos de Peixe Ômega-3</h3><p>Óleos marinhos premium para suplementos alimentares, nutracêuticos e ração animal/pets.</p><a href="#orcamento">Solicitar orçamento →</a></div></div>
+    <div class="seg"><img src="img/oil.jpg" alt="Ração animal"><div><h3>Ingredientes para Ração Animal</h3><p>Óleo de Peixe, Óleo de Salmão, Farinha de Peixe e Farinha de Salmão para nutrição animal e pet food.</p><a href="#orcamento">Solicitar orçamento →</a></div></div>
+    <div class="seg"><img src="img/laboratorio.jpg" alt="Laboratório"><div><h3>Qualidade atestada</h3><p>Análises físico-químicas constantes em laboratórios afiliados.</p><a href="#qualidade">Como garantimos →</a></div></div>
+  </div>
+</div></section>
+
+<section class="fundo-creme"><div class="wrap">
+  <div class="cabeca"><span class="tag">Benefícios & diferenciais</span><h2>Por que comprar no atacado Gran Oils</h2>
+  <p class="sub">Nossos produtos são reconhecidos pelo padrão de qualidade e pelo preço competitivo.</p></div>
+  <div class="beneficios">
+    <div class="ben"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></svg></div><h3>Trabalhe com estoque mínimo</h3><p>Temos variedade e rapidez na entrega.</p></div>
+    <div class="ben"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg></div><h3>Feche seus negócios com segurança</h3><p>Nossa entrega é garantida.</p></div>
+    <div class="ben"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 19l6-6 4 4 6-8"/></svg></div><h3>Garanta sua lucratividade</h3><p>Temos a melhor relação qualidade & preço.</p></div>
+    <div class="ben"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Não fique esperando</h3><p>Nosso atendimento é muito rápido.</p></div>
+  </div>
+</div></section>
+
+<section id="produtos"><div class="wrap">
+  <div class="cabeca"><span class="tag">Portfólio</span><h2>Óleos Vegetais</h2>
+  <p class="sub">Portfólio variado de óleos 100% naturais e prensados a frio. Atende diferentes necessidades e finalidades.</p></div>
+  <div class="produtos">
+    <div class="prod"><img src="img/abacate.jpg" alt="Óleo de Abacate"><div><h3>Óleo de Abacate</h3><small>Avocado Oil</small><a class="btn btn-ouro" href="#orcamento">Solicitar orçamento</a></div></div>
+    <div class="prod"><img src="img/coco.jpg" alt="Óleo de Coco"><div><h3>Óleo de Coco</h3><small>Coconut Oil</small><a class="btn btn-ouro" href="#orcamento">Solicitar orçamento</a></div></div>
+    <div class="prod"><img src="img/acai.jpg" alt="Óleo de Açaí"><div><h3>Óleo de Açaí</h3><small>Açaí Oil</small><a class="btn btn-ouro" href="#orcamento">Solicitar orçamento</a></div></div>
+    <div class="prod"><img src="img/alfazema.jpg" alt="Óleo de Alfazema"><div><h3>Óleo de Alfazema</h3><small>Lavender Oil</small><a class="btn btn-ouro" href="#orcamento">Solicitar orçamento</a></div></div>
+    <div class="prod"><img src="img/amendoas-doce.jpg" alt="Óleo de Amêndoas Doce"><div><h3>Óleo de Amêndoas Doce</h3><small>Sweet Almond Oil</small><a class="btn btn-ouro" href="#orcamento">Solicitar orçamento</a></div></div>
+    <div class="prod"><img src="img/girassol-25l.png" alt="Óleo de Girassol 25 litros" style="background:#f6f3e7"><div><h3>Óleo de Girassol</h3><small>Sunflower</small><a class="btn btn-ouro" href="#orcamento">Solicitar orçamento</a></div></div>
+    <div class="prod"><img src="img/algas.jpg" alt="Óleo de Algas Marinhas"><div><h3>Óleo de Algas Marinhas</h3><small>Sea Weed Oil</small><a class="btn btn-ouro" href="#orcamento">Solicitar orçamento</a></div></div>
+    <div class="prod"><img src="img/oil.jpg" alt="Mais de 40 variedades"><div><h3>+ de 40 variedades</h3><small>Alecrim, Algodão, Canela, Capsicum e mais</small><a class="btn btn-ouro" href="#orcamento">Pedir lista completa</a></div></div>
+  </div>
+  <div class="ver-todos"><a href="https://granoils-atacado.com.br/produtos/">Acessar todos os óleos →</a></div>
+</div></section>
+
+<section id="embalagens" class="fundo-creme"><div class="wrap emb">
+  <div>
+    <span class="tag">Embalagens</span>
+    <h2>Bombonas e tambores</h2>
+    <p class="sub">Nossos óleos estão disponíveis em bombonas e tambores de 5, 25 e 200 litros para atender a todas as necessidades. Garantimos o envase e armazenamento padronizado de produtos em salas adequadas e higienizadas.</p>
+    <a class="btn btn-ouro" style="margin-top:26px" href="#orcamento">Solicitar orçamento</a>
+  </div>
+  <div class="emb-lista">
+    <div class="emb-item"><img src="img/galao-5l.png" alt="Bombona 5 litros"><strong>5 L</strong></div>
+    <div class="emb-item"><img src="img/galao-25l.png" alt="Bombona 25 litros"><strong>25 L</strong></div>
+    <div class="emb-item"><img src="img/tambor-200l.png" alt="Tambor 200 litros"><strong>200 L</strong></div>
+  </div>
+</div></section>
+
+<section id="qualidade"><div class="wrap qual">
+  <img src="img/laboratorio.jpg" alt="Análises de qualidade">
+  <div>
+    <span class="tag">Um pouco sobre nós</span>
+    <h2>Somos seu parceiro ideal em óleos naturais</h2>
+    <p class="sub">Há 8 anos consolidados no mercado, a Gran Oils é conhecida por seus produtos de qualidade e por atender às necessidades específicas de cada cliente, sempre oferecendo preços competitivos, atendimento técnico diferenciado, logística eficiente e prazos de entrega pontuais.</p>
+    <ul class="lista-check">
+      <li><strong>Envase e armazenamento</strong><span>Padronizados em salas higienizadas e de acordo com os padrões Anvisa.</span></li>
+      <li><strong>Análises físico-químicas</strong><span>Constantes, em laboratórios afiliados.</span></li>
+      <li><strong>Auditorias internas</strong><span>Para garantir e manter nossa Política de Qualidade.</span></li>
+      <li><strong>Equipe técnica e comercial</strong><span>Insights sobre tendências e oportunidades de mercado.</span></li>
+      <li><strong>Manutenção de estoque</strong><span>Para garantir o fornecimento contínuo.</span></li>
+      <li><strong>Ecossustentabilidade</strong><span>Nunca realizamos testes em animais.</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="orcamento" class="orc"><div class="wrap">
+  <div>
+    <span class="tag" style="color:var(--ouro-claro)">Orçamento para empresas</span>
+    <h2>Estamos prontos para atendê-lo</h2>
+    <p>Conte o que sua empresa precisa e nossa equipe comercial retorna com a proposta. Se preferir, fale direto pelo WhatsApp.</p>
+    <ul>
+      <li>Óleos vegetais, óleos de peixe e ingredientes para ração animal</li>
+      <li>Bombonas e tambores de 5, 25 e 200 litros</li>
+      <li>Segunda a sexta, das 9h às 18h</li>
+    </ul>
+  </div>
+  <form id="form-orc" onsubmit="return enviar(event)">
+    <h3>Solicitar orçamento</h3>
+    <label>Nome<input name="nome" required></label>
+    <label>Empresa<input name="empresa" required></label>
+    <label>Segmento<select name="segmento"><option>Cosméticos</option><option>Alimentício</option><option>Ração / saúde animal</option><option>Suplementos / nutracêuticos</option><option>Revenda / distribuição</option><option>Outro</option></select></label>
+    <label>Telefone / WhatsApp<input name="tel" type="tel" required></label>
+    <label class="full">Quais óleos e volume aproximado?<textarea name="msg" rows="3" placeholder="Ex.: óleo de coco, 2 tambores de 200 L"></textarea></label>
+    <button class="btn btn-ouro" type="submit">Enviar pedido de orçamento</button>
+    <small>Amostra: o botão abre o WhatsApp com os dados preenchidos.</small>
+  </form>
+</div></section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="logo-rod"><img src="img/logo-granoils.png" alt="Gran Oils"></div>
+      <p>Somos uma empresa brasileira especializada em óleos vegetais 100% naturais que são extraídos por prensagem a frio.</p>
+    </div>
+    <div>
+      <h4>Contato</h4>
+      <ul><li>+55 11 9 3467-4007</li><li>contact@granoils.com</li><li>Rua Nilo Peçanha, 77 - Vila América<br>Santo André, SP · CEP 09110-310</li></ul>
+    </div>
+    <div>
+      <h4>Navegue</h4>
+      <ul><li><a href="#segmentos">Linhas de produto</a></li><li><a href="#produtos">Óleos Vegetais</a></li><li><a href="#qualidade">Um pouco sobre nós</a></li><li><a href="https://www.granoils.com.br/">Loja varejo</a></li><li><a href="https://www.instagram.com/granoils/">Instagram</a> · <a href="https://www.facebook.com/granoils">Facebook</a></li></ul>
+    </div>
+  </div>
+  <div class="copy">© 2026 Gran Oils Atacado · SNF - Comercial e Industrial de Cosméticos e Alimentos Ltda · CNPJ 39.257.750/0001-89</div>
+</footer>
+
+<a class="wa-flut" href="https://api.whatsapp.com/send?phone=5511934674007&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20no%20atacado." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2l-.4-.3z"/></svg></a>
+<div class="amostra">Amostra de layout — não publicado</div>
+
+<script>
+function enviar(e){
+  e.preventDefault();
+  var f=e.target, t="Olá! Gostaria de um orçamento no atacado.\nNome: "+f.nome.value+"\nEmpresa: "+f.empresa.value+"\nSegmento: "+f.segmento.value+"\nTelefone: "+f.tel.value+"\nPedido: "+f.msg.value;
+  window.open("https://api.whatsapp.com/send?phone=5511934674007&text="+encodeURIComponent(t),"_blank");
+  return false;
+}
+</script>
+</body>
+</html>
